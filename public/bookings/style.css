@@ -1,0 +1,225 @@
+
+/* Set height of the grid so .sidenav can be 100% (adjust as needed) */
+.row.content {height: 550px}
+
+/* Set gray background color and 100% height */
+.sidenav {
+  background-color: #f1f1f1;
+  height: 100%;
+}
+    
+/* On small screens, set height to 'auto' for the grid */
+@media screen and (max-width: 767px) {
+  .row.content {height: auto;} 
+}
+
+.navbar-brandimg img {
+    float: left;
+    /* height: 130px; */
+    padding: 0px 0px;
+    font-size: 18px;
+    line-height: 20px;
+    width: 130px;
+}
+
+.navbarmain {
+    margin-bottom: 5px;
+    border-bottom: 5px solid #7761DF;
+}
+
+.navbar-brandimg {
+    float: none !important;
+    height: 50px;
+    padding: 0px !important;
+    font-size: 18px;
+    line-height: 20px;
+}
+
+.navbar-togglee .icon-bare {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 1px;
+    background: repeating-radial-gradient(black, transparent 100px);
+}
+
+.mainbox {
+    background: #fff;
+    /*padding: 10px;*/
+    width: 100%;
+    border-radius: 22px;
+}
+
+.bodycontainer {
+    background: #7761DF;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}
+
+.mt26 {
+    margin-top: 26px !important;
+}
+
+.desknavbar-nav {
+    float: right;
+    margin-top: 15px;
+    background: #7761DF;
+    border-radius: 18px 0px 0px 18px;
+}
+.desknavbar-nav a{
+  color: #fff;
+}
+.desknavbar-nav a:hover{
+  color: #000;
+}
+
+.bookentry {
+    background: linear-gradient(38deg, #eb7ab8 0%, #d6a36f 100%);
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 28px 0px 0px 28px;
+}
+
+.enbox {
+    background: #f5eaff;
+    padding: 2px;
+    margin: 5px;
+    text-align: center;
+    border: 1px solid brown;
+}
+
+.enbox label{
+    width: 100%;
+    background: blueviolet;
+    color: #fff;
+}
+
+.hthead {
+    text-align: center;
+    font-weight: bold;
+    color: #42007f;
+    text-shadow: 1px 4px 5px #ccc;
+}
+
+.min-height600 {
+    min-height: 600px;
+}
+
+.mb10{
+  margin-bottom: 10px;
+}
+
+/*notification start*/
+.notification {
+    background-color: #555;
+    color: white;
+    text-decoration: none;
+    padding: 9px 15px;
+    position: relative;
+    /* display: inline-block; */
+    border-radius: 23px;
+    float: right;
+    top: 23px;
+    left: 375px;
+}
+
+
+
+.notification:hover {
+  background: red;
+}
+
+.notification .badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  padding: 5px 10px;
+  border-radius: 50%;
+  background-color: red;
+  color: white;
+}
+
+
+/*notification end*/
+
+
+/*accordians start*/
+
+.accordion {
+    background-color: #edf4ff;
+    color: #444;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 15px;
+    transition: 0.4s;
+}
+
+.accordion h3{
+  margin-top: 0px;
+  color: green;
+  font-weight: 600;
+}
+
+.acbox > .active, .accordion:hover {
+    background-color: #ffe6e6;
+}
+
+.ps {
+    background: #a63515;
+    padding: 8px;
+    color: #fff;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.accordion:after {
+    content: '\002B';
+    color: #ffffff;
+    font-weight: bold;
+    float: right;
+    margin-left: 5px;
+    font-size: 20px;
+    background: black;
+    width: 30px;
+    /* height: 16px; */
+    border-radius: 28px;
+    padding: 0px;
+    /* margin: 8px; */
+    text-align: center;
+}
+
+.acbox > .active:after {
+  content: "\2212";
+}
+
+.acbox > .panel {
+    padding: 0 0px;
+    background-color: #00215e;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    height: 210px;
+    overflow: scroll;
+}
+
+/*accordians end*/
+
+@media screen and (max-width: 767px) {
+  .bodycontainer {
+      background: #7761DF;
+      justify-content: center;
+      display: flex;
+      align-items: center;
+      padding: 15px;
+  }
+
+    .notification {
+      left: 0px;  
+  }
+}
