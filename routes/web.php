@@ -26,3 +26,4 @@ Route::get('/notification', [HomeController::class, 'notification']);
 
 Route::get('/lawn_booking', [LawnBookingController::class, 'lawn_booking']);
 Route::post('/lawn_booking', [LawnBookingController::class, 'store']);
+Route::get('/lawn_booking/delete/{id}', [LawnBookingController::class, 'delete'])->name('lawn_booking.delete');

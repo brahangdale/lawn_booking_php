@@ -6,23 +6,22 @@
             <h2 class="hthead">Past Complete Programs</h2>
          </div>
          <div class="row">
-            <!-- <div class="col-sm-3">
-               <div class="well">
-                  <h4>Users</h4>
-                  <p>1 Million</p> 
-               </div>
-               </div> -->
             <div class="container acbox">
                @foreach ($bookings as  $booking)
-                  <button class="accordion">
+                  <div class="accordion">
                   <h3>{{ $booking->customer_name }}</h3>
                   <span class="ps">Payment Pending : ₹ {{ $booking->pending_amount }}</span>
-                  </button>
+                  <a href="{{ route('lawn_booking.delete', ['id'=> $booking->id]) }}">
+                           <button style="margin: 10px;" type="submit" class="btn btn-success">Delete Entry</button>
+                        </a>
+               </div>
                   <div class="panel">
                   <div class="col-md-12">
-                     <center>
-                        <button style="margin: 10px;" type="submit" class="btn btn-success">Delete Entry</button>
-                     </center>
+                     <!-- <center>
+                        <a href="{{ route('lawn_booking.delete', ['id'=> $booking->id]) }}">
+                           <button style="margin: 10px;" type="submit" class="btn btn-success">Delete Entry</button>
+                        </a>
+                     </center> -->
                      <div class="clearfix"></div>
                      <div class="col-md-4">
                         <div class="enbox">

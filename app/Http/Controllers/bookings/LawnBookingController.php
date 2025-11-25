@@ -43,4 +43,13 @@ class LawnBookingController extends Controller
         // echo "<pre>";
         // print_r($request->all());
     }
+
+    public function delete($id){
+        $booking = LawnBooking::find($id);
+        if (!is_null($booking)){
+            $booking->delete();
+            return redirect('past_booking');
+        
+        }
+    }
 }
